@@ -1,0 +1,18 @@
+[tools]
+rust = "stable"
+
+[tasks.build]
+description = "cargo build"
+run = "cargo build"
+
+[tasks.test]
+description = "cargo test"
+run = "cargo test"
+
+[tasks.fmt]
+description = "cargo fmt"
+run = "cargo fmt --all"
+
+[tasks.clippy]
+description = "cargo clippy"
+run = "cargo clippy --all-targets"
